@@ -1,0 +1,61 @@
+W05 Final Project Proposal 
+
+1. Program Title:
+Employee Work-Hours & Payroll Calculator
+
+2. Program Description:
+This program will solve a real-world HR problem by calculating weekly employee work hours, overtime, and payroll amounts based on time-in/time-out data imported from a CSV file. Many small businesses manually calculate hours worked using spreadsheets, which is time-consuming and error-prone. My program will automate the entire process by reading clock-in records, computing total hours, identifying overtime, calculating gross pay using configurable hourly rates, and generating a clean summary report. The program will also handle missing or incorrect entries through error checking. This tool will be especially useful for businesses that do not yet have a full payroll system and need a simple, accurate way to compute weekly payroll for multiple employees.
+
+3. Learning Objectives:
+
+Learn to design a multi-function Python program that models a real-world HR/payroll process.
+
+Gain experience with reading and processing CSV data using Python.
+
+Practice designing reusable, testable functions with parameters and return values.
+
+Strengthen understanding of error handling with try/except blocks.
+
+Learn to write automated test functions using pytest.
+
+Improve data validation, file handling, and reporting presentation skills.
+
+Understand how to structure a program into logical, maintainable components.
+
+4. Modules Used:
+
+csv (to read employee and time-clock data)
+
+datetime (to parse and compute time durations)
+
+pytest (for automated testing)
+
+Optional: os (for file path handling, if needed)
+
+5. Function Names:
+I anticipate the following functions:
+
+load_timeclock_data(filename)
+
+load_employee_rates(filename)
+
+calculate_hours(records)
+
+compute_overtime(total_hours)
+
+compute_gross_pay(hours, overtime_hours, hourly_rate)
+
+generate_payroll_report(payroll_data)
+
+format_currency(amount)
+
+main()
+
+(Additional helper functions may be added as development progresses.)
+
+6. Test Function Names:
+At least two functions will be tested using pytest:
+
+test_calculate_hours()
+
+test_compute_gross_pay()
